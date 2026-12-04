@@ -1,16 +1,14 @@
-# Hello, this is Dodo IS Platform team!
+# Hello, this is Dodo Engineering!
 
-Dodo Engineering is a team developing the first digital franchising platform, Dodo IS. Dodo IS Platform digitalizes every micro process in our QSR businesses from Dodo Brands: Dodo Pizza and Drinkit. It covers all parts of the restaurant business — from shift scheduling and order tracking to real-time sales analytics. In addition, the platform is fully integrated with our customer-facing digital products. It already works in 26 countries in 1300+ restaurants and coffee shops. In addition, we have Dodo IS API and Marketplace, so any vendor may develop some add-ons for our system and improve our partners' processes and profits.
+Dodo Engineering is an IT company developing the digital franchising platform, Dodo IS. Dodo IS Platform digitalizes every micro process in our QSR businesses from Dodo Brands: Dodo Pizza and Drinkit. It covers all parts of the restaurant business — from shift scheduling and order tracking to real-time sales analytics. In addition, the platform is fully integrated with our customer-facing digital products. It already works in 27 countries in 1300+ restaurants and coffee shops. In addition, we have Dodo IS API and Marketplace, so any vendor may develop some add-ons for our system and improve our partners' processes and profits.
 
 
 # Numbers
 
-* 380+ employees at Dodo Engineering
-* 1300+ restaurants in 26 countries
+* 380 employees at Dodo Engineering
+* 1900 units in 26 countries (Dodo Pizza & Drinkit)
 * 22 000 000+ clients
-* $ 831 000 000 sales revenue
-* 500+ orders per minute (850 is our record)
-* 6000 RPS
+* 900 orders per minute 
 
 # Technology stack
 
